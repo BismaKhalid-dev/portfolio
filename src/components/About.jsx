@@ -12,7 +12,7 @@ import {
   User,
 } from 'lucide-react';
 
-import profileImg from '../assets/me.jpeg';
+import profileImg from '../assets/me.png';
 
 const CONTACT_EMAIL = 'bisma.khalid.dev@gmail.com'; // Apna email yahan update karein
 
@@ -192,7 +192,7 @@ const About = () => {
                   <div className="absolute bottom-3 left-3 right-3 rounded-xl bg-[#060913]/80 backdrop-blur-md border border-white/10 px-3.5 py-2.5 flex items-center justify-between gap-3 shadow-lg">
                     <div>
                       <div className="text-sm font-semibold text-white tracking-tight leading-tight">
-                        BK
+                        Bisma Khalid
                       </div>
                       <div className="text-[11px] font-mono text-slate-400 mt-0.5">
                         Full Stack Developer
@@ -257,7 +257,7 @@ const About = () => {
                   </div>
 
                   <h3 className="mt-2 text-xl sm:text-2xl lg:text-[26px] font-semibold text-white tracking-tight">
-                    Hi, I’m BK — Full Stack Developer
+                    Hi, I’m Bisma Khalid - Full Stack Developer
                   </h3>
 
                   <div className="mt-3.5 space-y-3 text-sm sm:text-[15px] text-slate-400 leading-[1.7]">

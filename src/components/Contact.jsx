@@ -12,7 +12,7 @@ import {
 
 const CONTACT_EMAIL = 'bisma.khalid.dev@gmail.com';
 const GITHUB_URL = 'https://github.com/BismaKhalid-dev';
-const LOCATION_TEXT = 'Lahore, Pakistan yrr ';
+const LOCATION_TEXT = 'Lahore, Pakistan';
 
 const INITIAL_FORM = {
   name: '',
