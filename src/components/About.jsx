@@ -12,7 +12,7 @@ import {
   User,
 } from 'lucide-react';
 
-import profileImg from '../assets/me.png';
+import profileImg from '../assets/meelook.png';
 
 const CONTACT_EMAIL = 'bisma.khalid.dev@gmail.com'; // Apna email yahan update karein
 
