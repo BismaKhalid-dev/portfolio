@@ -16,12 +16,12 @@ const SOCIAL_LINKS = [
   },
   {
     name: 'LinkedIn',
-    href: 'https://linkedin.com',
+    href: 'https://www.linkedin.com/in/bisma-khalid-bba107378/',
     icon: Briefcase,
   },
   {
     name: 'Email',
-    href: 'mailto:bismakhalid.dev@example.com',
+    href: 'mailto:bisma.khalid.dev@example.com',
     icon: Mail,
   },
 ];

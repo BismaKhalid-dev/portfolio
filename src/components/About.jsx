@@ -397,7 +397,7 @@ const About = () => {
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
                     <div className="flex flex-wrap items-center gap-3">
                       <a
-                        href="#book-call"
+                        href="#contact"
                         className="group relative overflow-hidden inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#008b8b] to-[#00a3a3] hover:from-[#009c9c] hover:to-[#00b8b8] text-white text-xs sm:text-sm font-semibold shadow-[0_0_24px_-4px_rgba(79,216,216,0.5)] hover:shadow-[0_0_32px_-2px_rgba(79,216,216,0.65)] transition-all active:scale-[0.98]"
                       >
                         {/* Subtle Hover Sheen */}
